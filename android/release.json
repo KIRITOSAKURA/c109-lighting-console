@@ -1,8 +1,8 @@
 {
-  "versionCode": 240,
-  "versionName": "2.4.0",
-  "apk": "android/releases/LightingConsole-2.4.0.apk",
-  "sha256": "4dceaff912b6d91130b4f5fd5d15bd64d6537b61d692b0b59dcc5250c396bf2a",
+  "versionCode": 241,
+  "versionName": "2.4.1",
+  "apk": "android/releases/LightingConsole-2.4.1.apk",
+  "sha256": "a84020a00208b66ac31a9c8cee78c13aa5a3a5c64a819d04e3b8e19eb475d813",
   "size": 123644,
-  "notes": "独立 Android 版：C109 绫波丽主题、作者页、三款灯具参数、应用内检查与下载新版。旧版不受影响。"
+  "notes": "应用名称统一为「智能布光控制台」。可覆盖更新 2.4.0，无需卸载。"
 }
