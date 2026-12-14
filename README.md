@@ -1,4 +1,4 @@
-# 智能布光控制台 · 绫波丽主题
+# 智能布光控制台 
 
 [下载 Android 安装包 v2.3.0](./LightingConsole-v2.3.0.apk?raw=true)
 
