@@ -6,4 +6,4 @@
 
 应用内打开「关于 → 更新设置」，在手机输入限定本仓库、Contents: Read-only 的 [GitHub fine-grained token](https://github.com/settings/personal-access-tokens/new)，以后直接在应用内检查与下载，由安卓确认安装。「关于」可见离线资料状态、当前版本和上次成功检查时间；下载校验通过后可在离线时打开系统安装确认。离线布光不受影响。版本和 SHA-256 见 [更新清单](./release.json)。
 
-2.3.0 已从当前下载移除；本仓库继续保持私有。
+2.3.0 已从当前下载移除；本仓库及历史已公开，浏览器直接下载 APK 不需要令牌。
