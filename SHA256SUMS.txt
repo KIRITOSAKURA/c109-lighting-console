@@ -1,1 +1,1 @@
-c82d9e026aa9f0213a6d446a9f61a1b743c03805f7cab8731c3d7dba5d44b87f  android/releases/LightingConsole-2.4.2.apk
+7d3cb274b04f876f742b7a74edf2be3266e4f8de9535e3e8a219ece0cc445f29  android/releases/LightingConsole-2.4.3.apk

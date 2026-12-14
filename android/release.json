@@ -1,8 +1,8 @@
 {
-  "versionCode": 242,
-  "versionName": "2.4.2",
-  "apk": "android/releases/LightingConsole-2.4.2.apk",
-  "sha256": "c82d9e026aa9f0213a6d446a9f61a1b743c03805f7cab8731c3d7dba5d44b87f",
-  "size": 127740,
-  "notes": "「关于」新增离线状态、当前版本与上次成功检查时间。检查、下载和安装分步显示，下载并校验后也可离线安装。原布光功能不变。"
+  "versionCode": 243,
+  "versionName": "2.4.3",
+  "apk": "android/releases/LightingConsole-2.4.3.apk",
+  "sha256": "7d3cb274b04f876f742b7a74edf2be3266e4f8de9535e3e8a219ece0cc445f29",
+  "size": 131836,
+  "notes": "「灯位」新增随设置更新的调灯速查卡，区分 TTL 补偿与手动功率，可复制清单并打开 Profoto Control。新增绫波丽主题细节和 Sony α1 II / Fujifilm GFX100 II 机身示意。"
 }
