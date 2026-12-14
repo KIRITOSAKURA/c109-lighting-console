@@ -1,9 +1,9 @@
 # 智能布光控制台
 
-[下载 Android 安装包 v2.4.1](./android/releases/LightingConsole-2.4.1.apk?raw=true) · [SHA-256 校验值](./SHA256SUMS.txt) · [网页版](https://c109-lighting-console.mellowcastle64.chatgpt.site/)
+[下载 Android 安装包 v2.4.2](./android/releases/LightingConsole-2.4.2.apk?raw=true) · [SHA-256 校验值](./SHA256SUMS.txt) · [网页版](https://c109-lighting-console.mellowcastle64.chatgpt.site/)
 
 适用于 Android 8.0 及以上。拍摄、灯位、造型、预设和灯具参数可离线使用。浏览器与应用各自保存数据，预设可通过 JSON 导入导出。
 
-已安装 2.4.0：可直接覆盖更新，保留数据；也可在「关于 → 检查更新」下载。2.3.0 已下架，不再提供下载。若要从已安装的 2.3.0 转移预设，请先在旧版导出 JSON，再在新版导入。
+已安装 2.4.0 或 2.4.1：可直接覆盖更新，保留数据；也可在「关于 → 检查更新」下载。2.3.0 已下架，不再提供下载。若要从已安装的 2.3.0 转移预设，请先在旧版导出 JSON，再在新版导入。
 
 应用内更新走私有仓库，首次需在「关于 → 更新设置」配置只读令牌。详见 [Android 说明](./android/README.md)。
