@@ -1,8 +1,8 @@
 {
-  "versionCode": 245,
-  "versionName": "2.4.5",
-  "apk": "android/releases/LightingConsole-2.4.5.apk",
-  "sha256": "049179a6b231fc86402ad30f6d2fff41e082e2b473f434e423cddbf70741223e",
-  "size": 144595,
-  "notes": "同步网页版 UI V4.5：绫波丽主题、Phosphor 矢量图标、按机身筛镜头与 C109 布光排版。保留离线预设、Profoto 调灯速查和应用内更新。"
+  "versionCode": 246,
+  "versionName": "2.4.6",
+  "apk": "android/releases/LightingConsole-2.4.6.apk",
+  "sha256": "4025e1a344df9b5def271946bc09a49ddaf396e103d0caf8833da414c07c0a1b",
+  "size": 431571,
+  "notes": "三盏离机闪灯只有一盏 TTL 时自动分为 A（TTL）、D/E（M）；TTL 勾选栏、灯位图和速查卡同步。安卓桌面图标更换为绫波丽，保留原有预设与应用内更新。"
 }

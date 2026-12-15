@@ -1,6 +1,6 @@
 # 智能布光控制台 · Android
 
-当前版本：[v2.4.5 安装包](./releases/LightingConsole-2.4.5.apk?raw=true)。Android 8.0 起。已装 2.4.4 可从「关于 → 检查新版」进入覆盖更新。2.4.0 至 2.4.3 可下载 APK 覆盖安装，保留现有预设。
+当前版本：[v2.4.6 安装包](./releases/LightingConsole-2.4.6.apk?raw=true)。Android 8.0 起。已装 2.4.4 可从「关于 → 检查新版」进入覆盖更新。2.4.0 至 2.4.3 可下载 APK 覆盖安装，保留现有预设。
 
 「灯位」新增随设置更新的调灯速查卡，区分 TTL 补偿与手动功率，可复制清单并打开 Profoto Control。新增绫波丽主题细节和 Sony α1 II / Fujifilm GFX100 II 机身示意。
 
@@ -9,3 +9,5 @@
 2.3.0 已从当前下载移除；本仓库及历史已公开，浏览器直接下载 APK 不需要令牌。
 
 2.4.5 内置网页版 V4.5 界面与 Phosphor 导航图标，保留离线预设、原生检查更新和 Profoto Control 入口。
+
+2.4.6：三灯单 TTL 时自动显示 A／D／E 分组；桌面图标使用绫波丽主题头像。

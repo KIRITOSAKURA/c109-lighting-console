@@ -1,6 +1,6 @@
 # 智能布光控制台
 
-[下载 Android 安装包 v2.4.5](./android/releases/LightingConsole-2.4.5.apk?raw=true) · [SHA-256 校验值](./SHA256SUMS.txt) · [网页版](https://c109-lighting-console.mellowcastle64.chatgpt.site/)
+[下载 Android 安装包 v2.4.6](./android/releases/LightingConsole-2.4.6.apk?raw=true) · [SHA-256 校验值](./SHA256SUMS.txt) · [网页版](https://c109-lighting-console.mellowcastle64.chatgpt.site/)
 
 适用于 Android 8.0 及以上。拍摄、灯位、造型、预设和灯具参数可离线使用。浏览器与应用各自保存数据，预设可通过 JSON 导入导出。
 
@@ -11,3 +11,5 @@
 2.4.4 起，「关于 → 检查新版」直接读取公开 GitHub 仓库，无须登录或令牌。APK 校验通过后仍由 Android 确认安装。详见 [Android 说明](./android/README.md)。
 
 2.4.5 内置网页版 V4.5 界面与 Phosphor 导航图标，保留离线预设、原生检查更新和 Profoto Control 入口。
+
+2.4.6：三灯单 TTL 时自动显示 A／D／E 分组；桌面图标使用绫波丽主题头像。
