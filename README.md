@@ -1,6 +1,6 @@
 # 智能布光控制台
 
-[下载 Android 安装包 v2.4.7](./android/releases/LightingConsole-2.4.7.apk?raw=true) · [SHA-256 校验值](./SHA256SUMS.txt) · [网页版](https://c109-lighting-console.mellowcastle64.chatgpt.site/)
+[下载 Android 安装包 v2.4.8](./android/releases/LightingConsole-2.4.8.apk?raw=true) · [SHA-256 校验值](./SHA256SUMS.txt) · [网页版](https://c109-lighting-console.mellowcastle64.chatgpt.site/)
 
 适用于 Android 8.0 及以上。拍摄、灯位、造型、预设和灯具参数可离线使用。浏览器与应用各自保存数据，预设可通过 JSON 导入导出。
 
@@ -15,3 +15,5 @@
 2.4.6：三灯单 TTL 时自动显示 A／D／E 分组；桌面图标使用绫波丽主题头像。
 
 2.4.7：手机端拍摄与灯位改为速查卡和折叠设置；馆内摄影默认开 A 组 B30 与 A10-F；修正 ND 与 HSS 推荐顺序。
+
+2.4.8：场景放到拍摄页首位，不再显示地图入口；拍摄速查可点按切换 M／A 档，二级菜单的曝光档和快门类型均改为两键直选。

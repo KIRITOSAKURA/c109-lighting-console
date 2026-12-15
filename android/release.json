@@ -1,8 +1,8 @@
 {
-  "versionCode": 247,
-  "versionName": "2.4.7",
-  "apk": "android/releases/LightingConsole-2.4.7.apk",
-  "sha256": "dbfb01f6d39a5dbd00210f47cbbc2c4c7bfbbf861b65bb83e1150e2cbd7dbb72",
+  "versionCode": 248,
+  "versionName": "2.4.8",
+  "apk": "android/releases/LightingConsole-2.4.8.apk",
+  "sha256": "2a191456bfa2c9cc9a02a860a0ba20f7ce3d40997560ce110ace2c180bc31e5b",
   "size": 435667,
-  "notes": "手机端拍摄与灯位改为速查卡和折叠设置；馆内摄影默认开 A 组 B30 与 A10-F；修正 ND 与 HSS 推荐顺序。"
+  "notes": "场景放到拍摄页首位，不再显示地图入口；拍摄速查可点按切换 M／A 档，二级菜单的曝光档和快门类型均改为两键直选。"
 }
