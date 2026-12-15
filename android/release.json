@@ -1,8 +1,8 @@
 {
-  "versionCode": 244,
-  "versionName": "2.4.4",
-  "apk": "android/releases/LightingConsole-2.4.4.apk",
-  "sha256": "53d142c4278c3d3753a17658d7724ec1b3b3b68d8ae86e49d5b0b872fba7da02",
-  "size": 127740,
-  "notes": "应用内检查和下载直接读取公开 GitHub 仓库，不再需要登录或填写令牌。保留 APK 校验、同签名覆盖安装和离线预设。"
+  "versionCode": 245,
+  "versionName": "2.4.5",
+  "apk": "android/releases/LightingConsole-2.4.5.apk",
+  "sha256": "049179a6b231fc86402ad30f6d2fff41e082e2b473f434e423cddbf70741223e",
+  "size": 144595,
+  "notes": "同步网页版 UI V4.5：绫波丽主题、Phosphor 矢量图标、按机身筛镜头与 C109 布光排版。保留离线预设、Profoto 调灯速查和应用内更新。"
 }
