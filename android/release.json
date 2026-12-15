@@ -1,8 +1,8 @@
 {
-  "versionCode": 246,
-  "versionName": "2.4.6",
-  "apk": "android/releases/LightingConsole-2.4.6.apk",
-  "sha256": "4025e1a344df9b5def271946bc09a49ddaf396e103d0caf8833da414c07c0a1b",
-  "size": 431571,
-  "notes": "三盏离机闪灯只有一盏 TTL 时自动分为 A（TTL）、D/E（M）；TTL 勾选栏、灯位图和速查卡同步。安卓桌面图标更换为绫波丽，保留原有预设与应用内更新。"
+  "versionCode": 247,
+  "versionName": "2.4.7",
+  "apk": "android/releases/LightingConsole-2.4.7.apk",
+  "sha256": "dbfb01f6d39a5dbd00210f47cbbc2c4c7bfbbf861b65bb83e1150e2cbd7dbb72",
+  "size": 435667,
+  "notes": "手机端拍摄与灯位改为速查卡和折叠设置；馆内摄影默认开 A 组 B30 与 A10-F；修正 ND 与 HSS 推荐顺序。"
 }
